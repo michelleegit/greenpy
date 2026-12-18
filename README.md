@@ -4,6 +4,8 @@
 
 Utilizamos um sistema de gamificação onde o usuário acumula pontos ao reciclar. Esses pontos podem ser convertidos em benefícios reais, como descontos em supermercados e produtos ecológicos.
 
+###Link do protótipo: https://www.figma.com/proto/2vH6qENG4IBNw0XLKDbk67/Greenpy?node-id=1-2&starting-point-node-id=1%3A2
+
 ## Origem do projeto
 
 O Greenpy nasceu como proposta de design para a competição de IHC (Interação Humano-Computador). Na época, o trabalho cobriu o levantamento do problema, o design da solução e o protótipo no Figma, descritos no artigo "Greenpy: Uma Plataforma centrada na colaboração humana para Sustentabilidade" (disponível em [`docs/artigo-greenpy.pdf`](docs/artigo-greenpy.pdf)).
