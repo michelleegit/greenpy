@@ -4,7 +4,7 @@
 
 Utilizamos um sistema de gamificação onde o usuário acumula pontos ao reciclar. Esses pontos podem ser convertidos em benefícios reais, como descontos em supermercados e produtos ecológicos.
 
-###Link do protótipo: https://www.figma.com/proto/2vH6qENG4IBNw0XLKDbk67/Greenpy?node-id=1-2&starting-point-node-id=1%3A2
+### Link do protótipo: https://www.figma.com/proto/2vH6qENG4IBNw0XLKDbk67/Greenpy?node-id=1-2&starting-point-node-id=1%3A2
 
 ## Origem do projeto
 
